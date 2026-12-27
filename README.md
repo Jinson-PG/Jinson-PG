@@ -12,6 +12,7 @@ I'm a vibe coder from Kerala, India, trained in Android development and freelanc
 | :--- | :--- | :--- |
 | [Services page](https://shop.graphmytrade.com/work/) | Walk down a 3D street of shops with your business name painted on the boards | [shop-suite/work](https://github.com/Jinson-PG/shop-suite/tree/main/work) |
 | [Hotel booking](https://shop.graphmytrade.com/hotel/) | Every room is under a sheet of real moving cloth. Pull it off, then book | [hotel](https://github.com/Jinson-PG/shop-suite/tree/main/hotel) |
+| [Architects](https://shop.graphmytrade.com/plot/), [bakery](https://shop.graphmytrade.com/loaf/), [bookkeeper](https://shop.graphmytrade.com/books/) | Three simple landing pages, one idea each | [plot](https://github.com/Jinson-PG/shop-suite/tree/main/plot) |
 | [Dental clinic](https://shop.graphmytrade.com/teeth/) | Brush 3D teeth, tap the one that hurts, book a time | [teeth](https://github.com/Jinson-PG/shop-suite/tree/main/teeth) |
 | [Printing company](https://shop.graphmytrade.com/press/) | Scroll into one dot of ink, then price a job | [press](https://github.com/Jinson-PG/shop-suite/tree/main/press) |
 | [Wool brand](https://shop.graphmytrade.com/knit/) | A knitted landing page that comes undone as you scroll | [knit](https://github.com/Jinson-PG/shop-suite/tree/main/knit) |
