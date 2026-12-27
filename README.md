@@ -11,16 +11,19 @@ I'm a vibe coder from Kerala, India, trained in Android development and freelanc
 <a href="https://shop.graphmytrade.com/"><img src="img/pemari.jpg" alt="Pemari, an online store with rain on the window"></a><br><b>Pemari, an online store.</b> Wipe the rain off the window, then shop.
 
 <table>
-<tr><td width="33%"><a href="https://jinsongeorge.pages.dev/hotel/"><img src="img/hotel.jpg" alt="Hotel booking"></a><br><b>Hotel booking</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/plot/"><img src="img/architects.jpg" alt="Architects"></a><br><b>Architects</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/loaf/"><img src="img/bakery.jpg" alt="Bakery"></a><br><b>Bakery</b></td></tr>
-<tr><td width="33%"><a href="https://jinsongeorge.pages.dev/teeth/"><img src="img/clinic.jpg" alt="Dental clinic"></a><br><b>Dental clinic</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/books/"><img src="img/bookkeeper.jpg" alt="Bookkeeper"></a><br><b>Bookkeeper</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/invoice/"><img src="img/invoice.jpg" alt="Invoice maker"></a><br><b>Invoice maker</b></td></tr>
+<tr><td width="33%"><a href="https://jinsongeorge.pages.dev/lantern/"><img src="img/lantern.jpg" alt="Flats for sale"></a><br><b>Flats for sale</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/handley/"><img src="img/handley.jpg" alt="Home repairs"></a><br><b>Home repairs</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/nightdesk/"><img src="img/nightdesk.jpg" alt="Software launch page"></a><br><b>Software launch page</b></td></tr>
+<tr><td width="33%"><a href="https://jinsongeorge.pages.dev/hotel/"><img src="img/hotel.jpg" alt="Hotel booking"></a><br><b>Hotel booking</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/teeth/"><img src="img/clinic.jpg" alt="Dental clinic"></a><br><b>Dental clinic</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/invoice/"><img src="img/invoice.jpg" alt="Invoice maker"></a><br><b>Invoice maker</b></td></tr>
 </table>
 
 Tap a picture to open the live page. These are my own sample projects.
 
 | Project | What it does | Code |
 | :--- | :--- | :--- |
-| [Pemari store](https://shop.graphmytrade.com) | Online store with a rainy window you can wipe, 12 products, cart and checkout | [pemari-shop](https://github.com/Jinson-PG/pemari-shop) |
+| [Pemari store](https://shop.graphmytrade.com) | Online store with a rainy window you can wipe, 12 products, size and colour filters, cart and checkout | [pemari-shop](https://github.com/Jinson-PG/pemari-shop) |
 | [Services page](https://jinsongeorge.pages.dev/) | Walk down a 3D street of shops with your business name painted on the boards | [shop-suite/work](https://github.com/Jinson-PG/shop-suite/tree/main/work) |
+| [Flats for sale](https://jinsongeorge.pages.dev/lantern/) | A 3D building where only the flats for sale are lit. Budget filter, photos, monthly payment, WhatsApp | [lantern](https://github.com/Jinson-PG/shop-suite/tree/main/lantern) |
+| [Home repairs](https://jinsongeorge.pages.dev/handley/) | Tap what is broken and it goes on a free quote. Before and after, click to call | [handley](https://github.com/Jinson-PG/shop-suite/tree/main/handley) |
+| [Software launch page](https://jinsongeorge.pages.dev/nightdesk/) | Drag the moon and dark mode ends. Prices, plan comparison, demo booking | [nightdesk](https://github.com/Jinson-PG/shop-suite/tree/main/nightdesk) |
 | [Hotel booking](https://jinsongeorge.pages.dev/hotel/) | Every room is under a sheet of real moving cloth. Pull it off, then book | [hotel](https://github.com/Jinson-PG/shop-suite/tree/main/hotel) |
 | [Architects](https://jinsongeorge.pages.dev/plot/), [bakery](https://jinsongeorge.pages.dev/loaf/), [bookkeeper](https://jinsongeorge.pages.dev/books/) | Three simple landing pages, one idea each | [plot](https://github.com/Jinson-PG/shop-suite/tree/main/plot) |
 | [Dental clinic](https://jinsongeorge.pages.dev/teeth/) | Brush 3D teeth, tap the one that hurts, book a time | [teeth](https://github.com/Jinson-PG/shop-suite/tree/main/teeth) |
