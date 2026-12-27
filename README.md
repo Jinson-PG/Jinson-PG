@@ -1,8 +1,8 @@
 # Jinson George
 
-Websites, online stores, billing and mobile apps. I do it all, from the plan to the launch.
+Websites, web apps, mobile apps, desktop apps and custom software. I do it all, from the plan to the launch.
 
-I'm a vibe coder from Kerala, India, trained in Android development and freelancing since 2021. I work remotely with businesses in any country.
+I'm a vibe coder from Kerala, India, trained in Android development and freelancing since 2021. I work remotely with companies of any size, in any country.
 
 **[See my work](https://shop.graphmytrade.com/work/)** · [LinkedIn](https://www.linkedin.com/in/jinson-pg/) · [Email](mailto:jinsongeorge62@gmail.com)
 
@@ -32,12 +32,14 @@ Tap a picture to open the live page. These are my own sample projects.
 
 ## What I do
 
-- Business websites and landing pages, plain or with 3D and motion
+- Company websites and landing pages, plain or with 3D and motion
 - Online stores with your own payment account
 - Booking for hotels, clinics, salons and restaurants
 - Billing, stock and delivery apps
 - Android and Flutter apps
-- Custom software to replace a spreadsheet
+- Web apps: logins, dashboards, portals, admin panels
+- Windows desktop apps
+- Custom software, when nobody sells what you need
 - Domain, hosting and Google setup
 - Changes and fixes on an existing site or app
 
