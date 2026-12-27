@@ -8,6 +8,13 @@ I'm a vibe coder from Kerala, India, trained in Android development and freelanc
 
 ## Try these
 
+<table>
+<tr><td width="33%"><a href="https://shop.graphmytrade.com/hotel/"><img src="img/hotel.jpg" alt="Hotel booking"></a><br><b>Hotel booking</b></td><td width="33%"><a href="https://shop.graphmytrade.com/plot/"><img src="img/architects.jpg" alt="Architects"></a><br><b>Architects</b></td><td width="33%"><a href="https://shop.graphmytrade.com/loaf/"><img src="img/bakery.jpg" alt="Bakery"></a><br><b>Bakery</b></td></tr>
+<tr><td width="33%"><a href="https://shop.graphmytrade.com/teeth/"><img src="img/clinic.jpg" alt="Dental clinic"></a><br><b>Dental clinic</b></td><td width="33%"><a href="https://shop.graphmytrade.com/books/"><img src="img/bookkeeper.jpg" alt="Bookkeeper"></a><br><b>Bookkeeper</b></td><td width="33%"><a href="https://shop.graphmytrade.com/"><img src="img/store.jpg" alt="Online store"></a><br><b>Online store</b></td></tr>
+</table>
+
+Tap a picture to open the live page. These are my own sample projects.
+
 | Project | What it does | Code |
 | :--- | :--- | :--- |
 | [Services page](https://shop.graphmytrade.com/work/) | Walk down a 3D street of shops with your business name painted on the boards | [shop-suite/work](https://github.com/Jinson-PG/shop-suite/tree/main/work) |
