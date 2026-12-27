@@ -32,7 +32,7 @@ Tap a picture to open the live page. These are my own sample projects.
 
 ## What I do
 
-- Company websites and landing pages, plain or with 3D and motion
+- Every kind of website: plain, corporate, news, portfolio, school, landing pages, or 3D and motion
 - Online stores with your own payment account
 - Booking for hotels, clinics, salons and restaurants
 - Billing, stock and delivery apps
