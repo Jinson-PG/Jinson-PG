@@ -4,33 +4,33 @@ Websites, web apps, mobile apps, desktop apps and custom software. I do it all, 
 
 I'm a vibe coder from Kerala, India, trained in Android development and freelancing since 2021. I work remotely with companies of any size, in any country.
 
-**[See my work](https://shop.graphmytrade.com/work/)** · [LinkedIn](https://www.linkedin.com/in/jinson-pg/) · [Email](mailto:jinsongeorge62@gmail.com)
+**[Portfolio and samples](https://jinsongeorge.pages.dev/)** · [LinkedIn](https://www.linkedin.com/in/jinson-pg/) · [Email](mailto:jinsongeorge62@gmail.com)
 
 ## Try these
 
-<a href="https://shop.graphmytrade.com/invoice/"><img src="img/invoice.jpg" alt="Invoice maker"></a><br><b>Counterfoil, a free invoice maker</b>
+<a href="https://shop.graphmytrade.com/"><img src="img/pemari.jpg" alt="Pemari, an online store with rain on the window"></a><br><b>Pemari, an online store.</b> Wipe the rain off the window, then shop.
 
 <table>
-<tr><td width="33%"><a href="https://shop.graphmytrade.com/hotel/"><img src="img/hotel.jpg" alt="Hotel booking"></a><br><b>Hotel booking</b></td><td width="33%"><a href="https://shop.graphmytrade.com/plot/"><img src="img/architects.jpg" alt="Architects"></a><br><b>Architects</b></td><td width="33%"><a href="https://shop.graphmytrade.com/loaf/"><img src="img/bakery.jpg" alt="Bakery"></a><br><b>Bakery</b></td></tr>
-<tr><td width="33%"><a href="https://shop.graphmytrade.com/teeth/"><img src="img/clinic.jpg" alt="Dental clinic"></a><br><b>Dental clinic</b></td><td width="33%"><a href="https://shop.graphmytrade.com/books/"><img src="img/bookkeeper.jpg" alt="Bookkeeper"></a><br><b>Bookkeeper</b></td><td width="33%"><a href="https://shop.graphmytrade.com/"><img src="img/store.jpg" alt="Online store"></a><br><b>Online store</b></td></tr>
+<tr><td width="33%"><a href="https://jinsongeorge.pages.dev/hotel/"><img src="img/hotel.jpg" alt="Hotel booking"></a><br><b>Hotel booking</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/plot/"><img src="img/architects.jpg" alt="Architects"></a><br><b>Architects</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/loaf/"><img src="img/bakery.jpg" alt="Bakery"></a><br><b>Bakery</b></td></tr>
+<tr><td width="33%"><a href="https://jinsongeorge.pages.dev/teeth/"><img src="img/clinic.jpg" alt="Dental clinic"></a><br><b>Dental clinic</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/books/"><img src="img/bookkeeper.jpg" alt="Bookkeeper"></a><br><b>Bookkeeper</b></td><td width="33%"><a href="https://jinsongeorge.pages.dev/invoice/"><img src="img/invoice.jpg" alt="Invoice maker"></a><br><b>Invoice maker</b></td></tr>
 </table>
 
 Tap a picture to open the live page. These are my own sample projects.
 
 | Project | What it does | Code |
 | :--- | :--- | :--- |
-| [Services page](https://shop.graphmytrade.com/work/) | Walk down a 3D street of shops with your business name painted on the boards | [shop-suite/work](https://github.com/Jinson-PG/shop-suite/tree/main/work) |
-| [Counterfoil](https://shop.graphmytrade.com/invoice/) | Free invoice maker. Type on the paper, save a PDF. Logo, layouts, tax, currencies, languages | [invoice](https://github.com/Jinson-PG/shop-suite/tree/main/invoice) |
-| [Hotel booking](https://shop.graphmytrade.com/hotel/) | Every room is under a sheet of real moving cloth. Pull it off, then book | [hotel](https://github.com/Jinson-PG/shop-suite/tree/main/hotel) |
-| [Architects](https://shop.graphmytrade.com/plot/), [bakery](https://shop.graphmytrade.com/loaf/), [bookkeeper](https://shop.graphmytrade.com/books/) | Three simple landing pages, one idea each | [plot](https://github.com/Jinson-PG/shop-suite/tree/main/plot) |
-| [Dental clinic](https://shop.graphmytrade.com/teeth/) | Brush 3D teeth, tap the one that hurts, book a time | [teeth](https://github.com/Jinson-PG/shop-suite/tree/main/teeth) |
-| [Printing company](https://shop.graphmytrade.com/press/) | Scroll into one dot of ink, then price a job | [press](https://github.com/Jinson-PG/shop-suite/tree/main/press) |
-| [Wool brand](https://shop.graphmytrade.com/knit/) | A knitted landing page that comes undone as you scroll | [knit](https://github.com/Jinson-PG/shop-suite/tree/main/knit) |
-| [Lunch app](https://shop.graphmytrade.com/tiffin/) | Phone app that installs from the browser and opens offline | [tiffin](https://github.com/Jinson-PG/shop-suite/tree/main/tiffin) |
 | [Pemari store](https://shop.graphmytrade.com) | Online store with a rainy window you can wipe, 12 products, cart and checkout | [pemari-shop](https://github.com/Jinson-PG/pemari-shop) |
-| [Billing](https://shop.graphmytrade.com/billing/) | Barcode, weight, discount, cash and change, VAT receipt | [shop-suite](https://github.com/Jinson-PG/shop-suite) |
-| [Shop management](https://shop.graphmytrade.com/stock/) | Sales, stock, supplier orders, customer credit | [shop-suite](https://github.com/Jinson-PG/shop-suite) |
-| [Delivery](https://shop.graphmytrade.com/delivery/) | Orders on a map and a phone screen for the rider | [shop-suite](https://github.com/Jinson-PG/shop-suite) |
+| [Services page](https://jinsongeorge.pages.dev/) | Walk down a 3D street of shops with your business name painted on the boards | [shop-suite/work](https://github.com/Jinson-PG/shop-suite/tree/main/work) |
+| [Hotel booking](https://jinsongeorge.pages.dev/hotel/) | Every room is under a sheet of real moving cloth. Pull it off, then book | [hotel](https://github.com/Jinson-PG/shop-suite/tree/main/hotel) |
+| [Architects](https://jinsongeorge.pages.dev/plot/), [bakery](https://jinsongeorge.pages.dev/loaf/), [bookkeeper](https://jinsongeorge.pages.dev/books/) | Three simple landing pages, one idea each | [plot](https://github.com/Jinson-PG/shop-suite/tree/main/plot) |
+| [Dental clinic](https://jinsongeorge.pages.dev/teeth/) | Brush 3D teeth, tap the one that hurts, book a time | [teeth](https://github.com/Jinson-PG/shop-suite/tree/main/teeth) |
+| [Printing company](https://jinsongeorge.pages.dev/press/) | Scroll into one dot of ink, then price a job | [press](https://github.com/Jinson-PG/shop-suite/tree/main/press) |
+| [Wool brand](https://jinsongeorge.pages.dev/knit/) | A knitted landing page that comes undone as you scroll | [knit](https://github.com/Jinson-PG/shop-suite/tree/main/knit) |
+| [Lunch app](https://jinsongeorge.pages.dev/tiffin/) | Phone app that installs from the browser and opens offline | [tiffin](https://github.com/Jinson-PG/shop-suite/tree/main/tiffin) |
+| [Counterfoil](https://jinsongeorge.pages.dev/invoice/) | Free invoice maker. Type on the paper, save a PDF. Logo, layouts, tax, currencies, languages | [invoice](https://github.com/Jinson-PG/shop-suite/tree/main/invoice) |
+| [Billing](https://jinsongeorge.pages.dev/billing/) | Barcode, weight, discount, cash and change, VAT receipt | [shop-suite](https://github.com/Jinson-PG/shop-suite) |
+| [Shop management](https://jinsongeorge.pages.dev/stock/) | Sales, stock, supplier orders, customer credit | [shop-suite](https://github.com/Jinson-PG/shop-suite) |
+| [Delivery](https://jinsongeorge.pages.dev/delivery/) | Orders on a map and a phone screen for the rider | [shop-suite](https://github.com/Jinson-PG/shop-suite) |
 | [GraphMyTrade](https://graphmytrade.com) | My own Windows desktop product, with its website | [Releases](https://github.com/Jinson-PG/GraphMyTrade-Releases) |
 
 ## What I do
