@@ -10,7 +10,7 @@ I'm a vibe coder from Kerala, India, trained in Android development and freelanc
 
 | Project | What it does | Code |
 | :--- | :--- | :--- |
-| [Services page](https://shop.graphmytrade.com/work/) | Type your business name and a 3D printer puts it on the bill | [shop-suite/work](https://github.com/Jinson-PG/shop-suite/tree/main/work) |
+| [Services page](https://shop.graphmytrade.com/work/) | Walk down a 3D street of shops with your business name painted on the boards | [shop-suite/work](https://github.com/Jinson-PG/shop-suite/tree/main/work) |
 | [Pemari store](https://shop.graphmytrade.com) | Online store with a rainy window you can wipe, 12 products, cart and checkout | [pemari-shop](https://github.com/Jinson-PG/pemari-shop) |
 | [Billing](https://shop.graphmytrade.com/billing/) | Barcode, weight, discount, cash and change, VAT receipt | [shop-suite](https://github.com/Jinson-PG/shop-suite) |
 | [Shop management](https://shop.graphmytrade.com/stock/) | Sales, stock, supplier orders, customer credit | [shop-suite](https://github.com/Jinson-PG/shop-suite) |
