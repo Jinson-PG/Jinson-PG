@@ -11,6 +11,11 @@ I'm a vibe coder from Kerala, India, trained in Android development and freelanc
 | Project | What it does | Code |
 | :--- | :--- | :--- |
 | [Services page](https://shop.graphmytrade.com/work/) | Walk down a 3D street of shops with your business name painted on the boards | [shop-suite/work](https://github.com/Jinson-PG/shop-suite/tree/main/work) |
+| [Hotel booking](https://shop.graphmytrade.com/hotel/) | Every window is a room. Pick a date, climb in, take the key | [hotel](https://github.com/Jinson-PG/shop-suite/tree/main/hotel) |
+| [Dental clinic](https://shop.graphmytrade.com/teeth/) | Brush 3D teeth, tap the one that hurts, book a time | [teeth](https://github.com/Jinson-PG/shop-suite/tree/main/teeth) |
+| [Printing company](https://shop.graphmytrade.com/press/) | Scroll into one dot of ink, then price a job | [press](https://github.com/Jinson-PG/shop-suite/tree/main/press) |
+| [Wool brand](https://shop.graphmytrade.com/knit/) | A knitted landing page that comes undone as you scroll | [knit](https://github.com/Jinson-PG/shop-suite/tree/main/knit) |
+| [Lunch app](https://shop.graphmytrade.com/tiffin/) | Phone app that installs from the browser and opens offline | [tiffin](https://github.com/Jinson-PG/shop-suite/tree/main/tiffin) |
 | [Pemari store](https://shop.graphmytrade.com) | Online store with a rainy window you can wipe, 12 products, cart and checkout | [pemari-shop](https://github.com/Jinson-PG/pemari-shop) |
 | [Billing](https://shop.graphmytrade.com/billing/) | Barcode, weight, discount, cash and change, VAT receipt | [shop-suite](https://github.com/Jinson-PG/shop-suite) |
 | [Shop management](https://shop.graphmytrade.com/stock/) | Sales, stock, supplier orders, customer credit | [shop-suite](https://github.com/Jinson-PG/shop-suite) |
@@ -21,7 +26,8 @@ I'm a vibe coder from Kerala, India, trained in Android development and freelanc
 
 - Business websites and landing pages, plain or with 3D and motion
 - Online stores with your own payment account
-- Billing, stock, delivery and booking apps
+- Booking for hotels, clinics, salons and restaurants
+- Billing, stock and delivery apps
 - Android and Flutter apps
 - Custom software to replace a spreadsheet
 - Domain, hosting and Google setup
